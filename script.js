@@ -288,7 +288,7 @@ function clickedchargedButton() {
 
   //pet_info.charge += 10; //increments charge by 10 
   var chargeAmount = $('#charge').attr('data-amount'); // reads the charge amount from the HTML button
-   pet_info.charge += Number(chargeAmount); // FIX: Number() turns the "10" string into the number 10
+     pet_info.charge += Number(chargeAmount); // FIX: Number() turns the "10" string into the number 10
 
   if (pet_info.charge >= 100) {
     pet_info.charge = 100;
